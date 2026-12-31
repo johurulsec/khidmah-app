@@ -1,0 +1,20 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+
+# This computer's settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+.claude/settings.local.json
+
+# Signing keys and secrets: never commit
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*

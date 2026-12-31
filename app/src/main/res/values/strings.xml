@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Khidmah</string>
+    <string name="error_title">Khidmah could not be opened</string>
+    <string name="error_connection">Check your internet connection, then try again.</string>
+    <string name="error_security">A secure connection could not be made. Check the date and time on your phone, or try another network.</string>
+    <string name="error_page_stopped">The page stopped working. Please try again.</string>
+    <string name="retry">Retry</string>
+    <string name="no_app_for_link">No app on this phone can open this link.</string>
+</resources>
